@@ -1,0 +1,26 @@
+{
+  "name": "neurocam-functions",
+  "version": "1.0.0",
+  "description": "NeuroCam backend — ephemeral token issuance and access control",
+  "scripts": {
+    "build": "tsc",
+    "build:watch": "tsc --watch",
+    "serve": "npm run build && firebase emulators:start --only functions",
+    "deploy": "firebase deploy --only functions",
+    "logs": "firebase functions:log"
+  },
+  "engines": {
+    "node": "22"
+  },
+  "main": "lib/index.js",
+  "dependencies": {
+    "@google/genai": "^1.0.1",
+    "firebase-admin": "^13.0.0",
+    "firebase-functions": "^7.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.9.2"
+  },
+  "private": true
+}

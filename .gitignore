@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+backend/functions/node_modules/
+backend/functions/lib/
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# Native (generated)
+/ios/
+/android/
+
+# Environment variables — NEVER commit secrets
+.env
+.env.local
+.env.*.local
+
+# Build artifacts
+*.tsbuildinfo
+expo-env.d.ts
+
+# Metro
+.metro-health-check*
+
+# Native keys & certs
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Debug / logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+firebase-debug*.log
+*.log
+
+# macOS
+.DS_Store
+*.pem
+
+# Editor / tooling
+.vscode/
+.idea/
+.brv/
+.kilocode/
+.claude/
+
+# Expo example app
+app-example/
